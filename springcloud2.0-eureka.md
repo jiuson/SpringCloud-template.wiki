@@ -5,14 +5,14 @@
 * SpringCloud-Alibaba的版本号：0.9.0.RELEASE
 
 ## 一级工程列表主要包含微服务主要的功能模块如下：
-### springcloud2.0-yipinketang-eureka-server提供Eureka Server微服务注册中心
-### springcloud2.0-yipinketang-zuul_gateway提供Zuul网关服务
-### springcloud2.0-yipinketang-eureka-client Eureka客户端服务（业务代码存放于此）
-### springcloud2.0-yipinketang-provider-service Eureka客户端——服务提供方（业务代码存放于此）
-### springcloud2.0-yipinketang-provider_1-service Eureka客户端——服务提供方（业务代码存放于此）
-### springcloud2.0-yipinketang-consumer-service Eureka客户端——服务调用方（业务代码存放于此）
-### zipkin-monitor 微服务链路跟踪监控服务（暂未调通）
-### spring-cloud-stream-rocketmq 消息服务（rocketmq）
+### 1、springcloud2.0-yipinketang-eureka-server提供Eureka Server微服务注册中心
+### 2、springcloud2.0-yipinketang-zuul_gateway提供Zuul网关服务
+### 3、springcloud2.0-yipinketang-eureka-client Eureka客户端服务（业务代码存放于此）
+### 4、springcloud2.0-yipinketang-provider-service Eureka客户端——服务提供方（业务代码存放于此）
+### 5、springcloud2.0-yipinketang-provider_1-service Eureka客户端——服务提供方（业务代码存放于此）
+### 6、springcloud2.0-yipinketang-consumer-service Eureka客户端——服务调用方（业务代码存放于此）
+### 7、zipkin-monitor 微服务链路跟踪监控服务（暂未调通）
+### 8、spring-cloud-stream-rocketmq 消息服务（rocketmq）
 
 
 
